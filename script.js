@@ -10,7 +10,7 @@ addBookmarkBtn.addEventListener("click", () => {
   const url = bookmarkUrl.value.trim();
 
   if (!name || !url) {
-    alert("Please Enter Valid Bookmark ame & Bookmark Url");
+    alert("Please Enter Valid Bookmark name & Bookmark Url");
     return;
   }
 
